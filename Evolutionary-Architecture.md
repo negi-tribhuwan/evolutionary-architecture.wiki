@@ -5,4 +5,4 @@
 
 
 ## Books:
-* ![Building Evolutionary Architectures: Support Constant Change](https://www.amazon.com/Building-Evolutionary-Architectures-Support-Constant/dp/1491986360)](https://images-na.ssl-images-amazon.com/images/I/51T9lrsUACL._SX379_BO1,204,203,200_.jpg)
+* [Building Evolutionary Architectures: Support Constant Change](https://www.amazon.com/Building-Evolutionary-Architectures-Support-Constant/dp/1491986360)]![](https://images-na.ssl-images-amazon.com/images/I/51T9lrsUACL._SX379_BO1,204,203,200_.jpg)
